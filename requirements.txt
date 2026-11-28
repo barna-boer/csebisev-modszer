@@ -1,11 +1,6 @@
 # A Python alapcsomagjain kívül szükséges külső csomagok.
 # Telepítés:  pip install -r requirements.txt
-#
-# A többi felhasznált modul (tkinter, math, random, time, os, sys) a Python
-# része, nem kell külön telepíteni. A tkinter a python.org-os telepítővel
-# (Windows, macOS) alapból felkerül; Linuxon külön rendszercsomag lehet
-# (pl. Ubuntun: sudo apt install python3-tk).
-#
+# A többi felhasznált modul (tkinter, math, random, time, os, sys)
 # Kipróbálva: Python 3.14, numpy 2.5.5, matplotlib 3.11.2 (macOS)
 
 numpy>=1.21         # a ponthalmaz tömbje és a távolságok számítása
