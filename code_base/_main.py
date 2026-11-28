@@ -1,20 +1,19 @@
 """
-A program indítója.
+A program inditoja.
 
-Platform: a program macOS-en készült és ott lett kipróbálva. 
-A kód nem használ operációsrendszer-függő részt (Python, tkinter, NumPy, matplotlib).
+Platform: a program macOS-en keszult es ott lett kiprobalva. 
+A kod nem hasznal oprendszer-fuggo reszt (Python, tkinter, NumPy, matplotlib).
 
-Futtatás (a projekt gyökeréből):  python3 code_base/_main.py
+Futtatás (a projekt gyokerebol):  python3 code_base/_main.py
 
 A program menete:
-  1. megnyílik a ponthalmaz-generátor ablaka (generator/generator_gui.py),
-  2. a "Vizsgálat indítása" gombra megnyílik a vizsgáló ablak (kiertekelo/vizsgalo_gui.py) a generált ponthalmazzal,
-  3. a "Vissza a generátorhoz" gombra a vizsgáló ablak bezárul, és újra a
-     generátor látszik (a beállított mezőkkel és ponthalmazzal),
-  4. a vizsgáló ablak bezárásakor (az ablak X gombjával) a program kilép.
+  1. megnyilik a ponthalmaz-generátor ablaka (generator/generator_gui.py),
+  2. a "Vizsgálat inditasa" gombra megnyílik a vizsgalo ablak (kiertekelo/vizsgalo_gui.py) a generált ponthalmazzal,
+  3. a "Vissza a generatorhoz" gombra a vizsgalo ablak bezarul
+  4. a vizsgalo ablak bezarasakor (az ablak X gombjával) a program kilép.
 
-A két ablakot ez a fájl köti össze: mindkét ablak egy-egy függvényt kap, 
-amelyet a megfelelő gomb megnyomásakor meghív.
+A ket ablakot ez a fajl köti össze: mindkét ablak egy-egy fuggvenyt kap, 
+amelyet a megfelelo gomb megnyomasakor meghiv.
 """
 
 import tkinter as tk
