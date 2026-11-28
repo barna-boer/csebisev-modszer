@@ -233,6 +233,8 @@ class GeneratorWindow:
         """A "Vizsgálat indítása" gomb: a ponthalmaz átadása a _main.py-nak."""
         if self.var_error.get() != "":
             return          # hibás mező van: a hibaüzenet már látszik
+        if self.points is None or self.generation_info is None:
+            return          # még nincs legenerált ponthalmaz
         # másolatot adunk át, hogy a vizsgálat ne módosíthassa az itteni pontokat
         self.on_start_analysis(self.points.copy(), self.generation_info)
 
@@ -316,8 +318,8 @@ class GeneratorWindow:
         A méretarány a rajzterület aktuális méretéhez igazodik."""
         canvas = self.canvas
         canvas.delete("all")
-        if self.points is None:
-            return
+        if self.points is None or self.generation_info is None:
+            return          # még nincs legenerált ponthalmaz
         info = self.generation_info
         center_x, center_y = info["center"]
 

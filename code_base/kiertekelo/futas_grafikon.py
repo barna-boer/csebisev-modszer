@@ -165,9 +165,7 @@ class RunChartsWindow:
             ax.set_xlim(0, len(current_values) - 1)
             ax.set_ylim(min(min(best_values), nominal) / 2, max(max(current_values), nominal) * 2)
 
-            ax.set_title(f"{result.method_name}   –   {len(current_values) - 1} iteráció után:   "
-                         f"aktuális = {current_values[-1]:.3e},   legjobb = {best_values[-1]:.3e}",
-                         fontsize=10)
+            ax.set_title(result.method_name, fontsize=10)
             ax.set_ylabel("szélesség (R − r)")
             ax.legend(loc="upper right", fontsize=8)
 

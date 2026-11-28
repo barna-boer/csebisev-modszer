@@ -83,7 +83,7 @@ A vizsgáló ablak **„Futás grafikonjai”** gombja külön ablakban, ugyanar
 - **zöld:** az eddig talált legjobb szélesség,
 - **szürke szaggatott:** a névleges (várt) szélesség.
 
-A grafikonok címében a futás végén elért két érték látszik. Az adatokat a `korillesztes.py` módszerei adják: az eredmény `history` listájába a kezdőállapot után és minden iteráció után beírják az (aktuális, legjobb) szélességet. Ez a keresést nem befolyásolja.
+A grafikonok címe a módszer neve. Az adatokat a `korillesztes.py` módszerei adják: az eredmény `history` listájába a kezdőállapot után és minden iteráció után beírják az (aktuális, legjobb) szélességet. Ez a keresést nem befolyásolja.
 
 
 ## Használat a kódból
