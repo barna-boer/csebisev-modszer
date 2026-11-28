@@ -1,28 +1,22 @@
 """
 Körillesztés Csebisev elve szerint, keresőmódszerekkel.
 
-A feladat: a ponthalmazhoz olyan (a, b) középpontot keresünk, amelyre a
-pontokat közrefogó két koncentrikus kör közötti gyűrű a lehető legkeskenyebb.
 Egy (a, b) középpontnál:
     r_inner = a legközelebbi pont távolsága     (a belső kör sugara)
     r_outer = a legtávolabbi pont távolsága     (a külső kör sugara)
     szélesség = r_outer - r_inner               (ezt minimalizáljuk)
-A keresés egy állapota tehát egy (a, b) pont a síkon.
 
-A három keresőmódszer (az előadás lépései alapján):
-  - hegymászó algoritmus véletlen újraindítással (4. előadás, 45. és 50. dia)
-  - szimulált hűtés                               (4. előadás, 51-53. dia)
-  - genetikus algoritmus                          (4. előadás, 60-66. dia)
-Mivel minimalizálunk, az előadásbeli "f(s') >= f(s)" (jobb) feltétel itt
-"f(s') < f(s)" lesz: a kisebb szélesség a jobb.
+A három keresőmódszer:
+  - hegymászó algoritmus véletlen újraindítással
+  - szimulált hűtés
+  - genetikus algoritmus
 
 Mindhárom módszer ugyanúgy hívható:
     result = hill_climbing(points, max_iter, seed)
+
 A leállási feltétel az iterációk száma (max_iter), mert a legkisebb
 szélességet előre nem ismerjük. Ugyanazzal a seeddel mindig ugyanaz az
 eredmény jön ki.
-
-Ebben a fájlban nincs grafikus kód.
 """
 
 import math

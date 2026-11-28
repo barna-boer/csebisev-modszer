@@ -37,6 +37,8 @@ python3 tests/teszt_korillesztes.py    # ellenőrzés
 
 A parancsokat a projekt gyökeréből kell kiadni. VS Code-ban a `code_base/_main.py` a ▶ gombbal is indítható.
 
+A program macOS-en készült és ott lett kipróbálva. A kód nem használ operációsrendszer-függő részt, ezért Windowson is futnia kell, de ott nem lett tesztelve. Windowson a parancsokban `python3` helyett `python` (vagy `py`) kell, és a gombok, betűk kinézete kissé eltérhet.
+
 ## A generálás (generator_gui.py)
 
 1. Egy névleges kör (középpont + sugár R) a kiindulás.

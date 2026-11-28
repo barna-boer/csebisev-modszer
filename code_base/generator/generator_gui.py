@@ -11,7 +11,7 @@ Megadható:
   - a kiugró pontok aránya,
   - a seed (ugyanazzal a seeddel mindig ugyanaz a ponthalmaz jön ki).
 
-Bármelyik mező módosításakor a ponthalmaz azonnal újragenerálódik ugyanazzal
+Bármelyik mező módosításakor a ponthalmaz újragenerálódik ugyanazzal
 a seeddel, így csak a módosított paraméter hatása látszik. Az "Új véletlen
 halmaz" gomb új seedet sorsol.
 

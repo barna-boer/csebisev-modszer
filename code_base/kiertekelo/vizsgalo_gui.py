@@ -1,25 +1,6 @@
 """
 A vizsgáló ablak: a Csebisev-körillesztés eredményei.
 
-A generátorból ("Vizsgálat indítása" gomb) kapott ponthalmazra lefut a három
-keresőmódszer (hegymászó, szimulált hűtés, genetikus algoritmus), mind
-ugyanazzal az iterációszámmal és seeddel. Az ablakban látszik:
-  - egy grafikon: a ponthalmaz, a névleges (várt) kör, és a táblázatban
-    kiválasztott módszer két koncentrikus köre (r és R sugárral), valamint az
-    illesztett kör ((r + R) / 2 sugárral),
-  - egy táblázat: legfelül a névleges (várt) értékek, alatta a három módszer.
-    A legkisebb szélességű módszer sora zöld. Egy sorra kattintva annak az
-    eredménye látszik a grafikonon.
-
-A "Futtatás" gombbal más iterációszámmal is újra lefuttathatók a módszerek.
-A "Futás grafikonjai" gomb külön ablakban megmutatja, hogyan haladt a három
-módszer iterációról iterációra (futas_grafikon.py).
-
-A névleges sor a generálás középpontjából és sugarából jön. A szélesség, r és
-R ennél a sornál a névleges középpontból mérve értendő: ekkora gyűrűt okoznak
-a hibák (alakhiba, zaj, kiugró pontok). Egy jó módszer ennél nem ad nagyobb
-szélességet.
-
 A számítás a korillesztes.py-ban van, ez a fájl csak a megjelenítés.
 """
 
