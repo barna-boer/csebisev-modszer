@@ -1,7 +1,7 @@
 """
 A vizsgáló ablak: a Csebisev-körillesztés eredményei.
 
-A számítás a korillesztes.py-ban van, ez a fájl csak a megjelenítés.
+A számítás a korillesztes.py-ban van, itt csak a megjelenítés.
 """
 
 import math

@@ -6,11 +6,14 @@ feljegyzi (result.history), hogy hol tart a keresés:
   - az aktuális állapot szélessége (genetikus algoritmusnál a populáció
     átlagos szélessége),
   - az eddig talált legjobb szélesség.
-Ez az ablak lefuttatja a három módszert, és kirajzolja ezeket az adatsorokat.
-Mindhárom módszer külön grafikont kap: vízszintesen az iteráció, függőlegesen
-a gyűrű szélessége (R − r). A függőleges tengely logaritmikus, mert a
-szélesség a futás során több nagyságrendet csökkenhet. A szürke szaggatott
-vonal a névleges (várt) szélesség.
+
+Lefuttatja a három módszert, és kirajzolja ezeket az adatsorokat.
+Mindhárom módszer külön grafikonon
+- vízszintesen az iteráció, 
+- függőlegesen a gyűrű szélessége (R − r).
+
+ A függőleges tengely logaritmikus 
+ A szürke szaggatott vonal a névleges (várt) szélesség.
 
 Megnyitása: a vizsgáló ablak "Futás grafikonjai" gombjával.
 """
